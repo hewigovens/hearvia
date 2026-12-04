@@ -31,7 +31,7 @@ struct GeminiLiveClientTests {
     /// The live service rejects transcript settings inside `generationConfig` (close 1007), whatever the guide's example shows.
     @Test func setupPutsTranslationInGenerationConfigAndTranscriptsBesideIt() throws {
         let setup = try #require(GeminiLiveConfiguration(targetLanguage: "zh").setupMessage["setup"] as? [String: Any])
-        #expect(setup["model"] as? String == "models/gemini-3.5-live-translate-preview")
+        #expect(setup["model"] as? String == "models/gemini-4-live-translate")
         let generation = try #require(setup["generationConfig"] as? [String: Any])
         let translation = try #require(generation["translationConfig"] as? [String: Any])
         #expect(translation["targetLanguageCode"] as? String == "zh-Hans")

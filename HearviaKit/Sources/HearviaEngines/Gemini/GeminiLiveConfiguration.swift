@@ -4,7 +4,7 @@ import HearviaCore
 public struct GeminiLiveConfiguration: Sendable {
     public var targetLanguage: String
     public var transcribesSource: Bool
-    public var model = "gemini-3.5-live-translate-preview"
+    public var model = "gemini-4-live-translate"
     public var endpoint = URL(string: "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent")!
 
     /// Google ends a Live connection after about ten minutes; the engine rotates to a new one before then.
